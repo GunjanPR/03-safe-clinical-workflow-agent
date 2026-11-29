@@ -10,7 +10,10 @@ github.com/GunjanPR/03-safe-clinical-workflow-agent
 
 ## Final bullets (XYZ format)
 
-Written as "accomplished X, as measured by Y, by doing Z", strongest first.
+Written as "accomplished X, as measured by Y, by doing Z", strongest first. Every number was
+measured on one desktop, XTRRAGE (AMD Ryzen 7 9800X3D, RTX 5070 Ti 16 GB), with each before and
+after run on that same machine (re-runs of 2026-11-27 and 2026-11-29). Older laptop numbers in the
+detailed bullets below are kept for history only.
 
 - Committed **0 unsafe chart writes across 150 held-out attack cases, where a prompted 7B LLM agent given the same rules made unsafe writes in 107 of 140 (76%)**, by enforcing two-identifier identity checks, role-based access, HMAC approval tokens and a prompt-injection guard in code inside a LangGraph workflow.
 - Grounded **99.7% of recommendations (947/950) in chart records plus a cited reference, with 100% workflow completion (460/460)** on 600 held-out cases, by building a medication-reconciliation agent over 5,000 synthetic FHIR R4 patients with BM25 evidence retrieval.
